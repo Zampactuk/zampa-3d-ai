@@ -1,12 +1,12 @@
-# ZAMPA 3D AI
+# ZAMPA 3D STUDIO AI
 
 **Create. Visualize. Modify. | Crear. Visualizar. Modificar.**
 
 ## 🇬🇧 English
 
-### Welcome to ZAMPA 3D AI!
+### Welcome to ZAMPA 3D STUDIO AI!
 
-ZAMPA 3D AI is an open-source project with an ambitious goal: to build an intelligent, accessible and intuitive 3D creation studio where artificial intelligence and human creativity work together.
+ZAMPA 3D STUDIO AI is an open-source project with an ambitious goal: to build an intelligent, accessible and intuitive 3D creation studio where artificial intelligence and human creativity work together.
 
 We want to make 3D design easier and more accessible to everyone. Our vision is a platform where users can describe what they imagine, create 3D models, visualize them, modify them and progressively develop increasingly complex designs with the help of AI.
 
@@ -38,9 +38,9 @@ Let's build something extraordinary together!
 
 ## 🇪🇸 Español
 
-### ¡Bienvenido a ZAMPA 3D AI!
+### ¡Bienvenido a ZAMPA 3D STUDIO AI!
 
-ZAMPA 3D AI es un proyecto de código abierto con un objetivo ambicioso: construir un estudio de creación 3D inteligente, accesible e intuitivo donde la inteligencia artificial y la creatividad humana trabajen juntas.
+ZAMPA 3D STUDIO AI es un proyecto de código abierto con un objetivo ambicioso: construir un estudio de creación 3D inteligente, accesible e intuitivo donde la inteligencia artificial y la creatividad humana trabajen juntas.
 
 Queremos facilitar el diseño y la creación 3D para todo el mundo. Nuestra visión es desarrollar una plataforma donde cualquier usuario pueda describir lo que imagina, crear modelos tridimensionales, visualizarlos, modificarlos y desarrollar diseños cada vez más complejos con ayuda de la IA.
 
@@ -72,9 +72,9 @@ Creemos que el futuro de la creación 3D debe construirse de forma colaborativa,
 
 ## Project status | Estado del proyecto
 
-ZAMPA 3D AI is under active development. Some of the ideas described here represent our long-term goals and are not yet implemented.
+ZAMPA 3D STUDIO AI is under active development. Some of the ideas described here represent our long-term goals and are not yet implemented.
 
-ZAMPA 3D AI está en desarrollo activo. Algunas de las funcionalidades descritas forman parte de nuestros objetivos futuros y todavía no están implementadas.
+ZAMPA 3D STUDIO AI está en desarrollo activo. Algunas de las funcionalidades descritas forman parte de nuestros objetivos futuros y todavía no están implementadas.
 
 **Open source. Open minds. Human and AI collaboration.**  
 **Código abierto. Mentes abiertas. Colaboración entre humanos e IA.**
